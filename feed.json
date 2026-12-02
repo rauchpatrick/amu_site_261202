@@ -1,0 +1,14 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "Cours Informatique et Communicatoin",
+    "description": "",
+    "home_page_url": "https://rauchpatrick.github.io/amu_site_261202",
+    "feed_url": "https://rauchpatrick.github.io/amu_site_261202/feed.json",
+    "user_comment": "",
+    "icon": "https://rauchpatrick.github.io/amu_site_261202/media/website/logo_amu.png",
+    "author": {
+        "name": "Patrick Rauch"
+    },
+    "items": [
+    ]
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://rauchpatrick.github.io/amu_site_261202/sitemap.xml
